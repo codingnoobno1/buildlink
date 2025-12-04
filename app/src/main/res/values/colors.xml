@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="orange_primary">#FF6B35</color>
+    <color name="orange_light">#FF8C61</color>
+    <color name="orange_dark">#E85A2A</color>
+    
+    <color name="blue_primary">#004E89</color>
+    <color name="blue_light">#1A7FB8</color>
+    <color name="blue_dark">#003A66</color>
+    
+    <color name="teal_accent">#00B4D8</color>
+    <color name="teal_light">#48CAE4</color>
+    <color name="teal_dark">#0096C7</color>
+    
+    <color name="amber_accent">#FFA500</color>
+    <color name="amber_light">#FFB733</color>
+    <color name="amber_dark">#CC8400</color>
+    
+    <!-- Neutral Colors -->
+    <color name="background_light">#F8F9FA</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_tertiary">#999999</color>
+    <color name="text_on_dark">#FFFFFF</color>
+    
+    <!-- Semantic Colors -->
+    <color name="success_green">#10B981</color>
+    <color name="warning_yellow">#F59E0B</color>
+    <color name="error_red">#EF4444</color>
+    <color name="info_blue">#3B82F6</color>
+    
+    <!-- Legacy Support -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
